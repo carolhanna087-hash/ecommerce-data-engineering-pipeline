@@ -153,6 +153,7 @@ The validation process checks:
 | Original rows | 1,067,371 |
 | Silver rows | 1,055,233 |
 | Quarantined rows | 12,138 |
+<<<<<<< HEAD
 | Cancelled rows in Silver | 19
 
 ## Analytics
@@ -209,3 +210,6 @@ The `etl_watermarks` table tracks the following source sheets:
 ### Conclusion
 
 The tests confirmed that incremental loading works correctly, duplicate records are prevented, new records can be inserted, and existing database records are preserved. 
+=======
+| Cancelled rows in Silver | 19
+>>>>>>> origin/main
