@@ -2,7 +2,7 @@
 import pandas as pd
 import psycopg2
 from psycopg2.extras import execute_values
-from getpass import getpass
+import os
 
 
 # ==========================================
@@ -104,11 +104,11 @@ df["invoice_date"] = pd.to_datetime(
 # ==========================================
 
 conn = psycopg2.connect(
-    host="localhost",
+    host=os.getenv("DB_HOST", "host.docker.internal"),
     database="ecommerce_dw",
     user="postgres",
-    password=getpass("Enter PostgreSQL password: "),
-    port="5433"
+    password=os.getenv("DB_PASSWORD"),
+    port="5432"
 )
 
 try:
